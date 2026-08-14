@@ -1,3 +1,70 @@
-baseURL = 'https://example.org/'
-languageCode = 'en-us'
-title = 'My New Hugo Site'
+baseURL = "https://example.org/"
+languageCode = "zh-tw"
+defaultContentLanguage = "zh-tw"
+title = "李燦的技術債"
+theme = "PaperMod"
+hasCJKLanguage = true
+enableRobotsTXT = true
+
+[pagination]
+  pagerSize = 10
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[taxonomies]
+  tag = "tags"
+
+[params]
+  env = "production"
+  description = "後端工程師的雜記"
+  author = "李燦"
+  defaultTheme = "light"
+  disableThemeToggle = false
+  ShowReadingTime = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+  ShowRssButtonInSectionTermList = true
+  ShowToc = false
+  DateFormat = "2006-01-02"
+
+  [params.label]
+    text = "李燦的技術債"
+    icon = "/avatar.png"
+    iconHeight = 32
+
+  [params.assets]
+    favicon = "/avatar.png"
+
+  [params.homeInfoParams]
+    Title = "李燦的技術債"
+    Content = "後端工程師，寫一些踩過的坑跟生活雜事。"
+
+  [[params.socialIcons]]
+    name = "github"
+    url = "https://github.com/lichan-trial"
+
+  [[params.socialIcons]]
+    name = "rss"
+    url = "/index.xml"
+
+  [params.footer]
+    text = "[GitHub 原始碼](https://github.com/lichan-trial/lichan-trial.github.io)"
+
+[menu]
+  [[menu.main]]
+    identifier = "archives"
+    name = "封存"
+    url = "/archives/"
+    weight = 10
+  [[menu.main]]
+    identifier = "tags"
+    name = "標籤"
+    url = "/tags/"
+    weight = 20
+
+[markup]
+  [markup.highlight]
+    noClasses = false
+    lineNos = false
